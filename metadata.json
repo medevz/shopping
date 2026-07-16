@@ -1,0 +1,6 @@
+{
+  "name": "Me Shopping Zone",
+  "description": "A premium, production-ready affiliate shopping platform with an interactive user experience and fully functional admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
